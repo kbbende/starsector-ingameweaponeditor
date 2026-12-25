@@ -1,0 +1,159 @@
+32708 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] START game=Starsector 0.98.5a-RC9 mission=swl_firing_range player=Reference npc=Long View
+33063 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=-0.7999999 START
+33137 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] BASE phase=BEFORE id=lightac damage=50.00 range=700.00 projectileRange=700.00 flux=40.00 derivedDamage=50.00 dps=100.00 fluxPerSecond=80.00 fluxPerDamage=0.8000
+33163 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=BEFORE side=player id=lightac itu=false sharedSpec=true damage=50.00 damageMult=1.000 range=700.00 flux=40.00
+33163 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=BEFORE side=npc id=lightac itu=true sharedSpec=true damage=50.00 damageMult=1.000 range=840.00 flux=40.00
+33164 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] BASE phase=BEFORE id=lightmortar damage=75.00 range=700.00 projectileRange=700.00 flux=50.00 derivedDamage=75.00 dps=75.00 fluxPerSecond=50.00 fluxPerDamage=0.6667
+33164 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=BEFORE side=player id=lightmortar itu=false sharedSpec=true damage=75.00 damageMult=1.000 range=700.00 flux=50.00
+33164 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=BEFORE side=npc id=lightmortar itu=true sharedSpec=true damage=75.00 damageMult=1.000 range=840.00 flux=50.00
+33222 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=BEFORE volley=IMPACT side=player id=lightac baseDamage=50.00 damage=50.00 fluxBefore=0.00 fluxAfter=40.00 fluxDelta=40.00 getterFlux=40.00
+33223 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=BEFORE volley=IMPACT side=npc id=lightac baseDamage=50.00 damage=50.00 fluxBefore=0.00 fluxAfter=40.00 fluxDelta=40.00 getterFlux=40.00
+33720 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=BEFORE now=BEFORE side=npc id=lightac damage=50.00 shield=false
+33723 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=BEFORE now=BEFORE side=npc id=lightac armor=-0.00 hull=50.00 shield=0.00
+33724 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=BEFORE now=BEFORE side=player id=lightac damage=50.00 shield=false
+33724 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=BEFORE now=BEFORE side=player id=lightac armor=-0.00 hull=50.00 shield=0.00
+33735 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=BEFORE target=player hpLost=50.00
+33735 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=BEFORE target=npc hpLost=50.00
+33887 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.016332865 AMMO stage=1 held=2 cap=8 batch=2.0 rate=2.0 progress=0.4
+33899 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.049666166 SHOT id=lightdualac n=1 damage=50.0 flux=80.0 spread=1.5
+33900 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.049666166 BURST active=true
+33992 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.13433278 SHOT id=lightdualac n=2 damage=95.0 flux=80.0 spread=4.4333334
+34024 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.16766608 TICK phase=0 damage=100.0 hull=7.4399414 same=true
+34082 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.23433268 CHARGE level=0.3633333
+34114 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.26766598 TICK phase=0 damage=100.0 hull=10.299805 same=true
+34214 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.3676659 TICK phase=0 damage=100.0 hull=10.299805 same=true
+34277 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=BEFORE volley=CONTROL_FLIGHT side=player id=lightmortar baseDamage=75.00 damage=75.00 fluxBefore=40.00 fluxAfter=90.00 fluxDelta=50.00 getterFlux=50.00
+34278 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=BEFORE volley=CONTROL_FLIGHT side=npc id=lightmortar baseDamage=75.00 damage=75.00 fluxBefore=40.00 fluxAfter=90.00 fluxDelta=50.00 getterFlux=50.00
+34310 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.4676658 TICK phase=0 damage=100.0 hull=10.299805 same=true
+34345 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.5009991 LIMIT shots=0 room=160.0 cost=184.0
+34359 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.51766574 SHOT id=arbalest n=1 damage=200.0 flux=6964.0 spread=2.5
+34361 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.51766574 PAID cost=184.0 overload=false
+34407 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.5676657 TICK phase=1 damage=100.0 hull=10.299805 same=true
+34458 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.61766565 SHOT id=railgun n=1 damage=113.0 flux=107.0 spread=0.0
+34459 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.61766565 AMMO stage=2 held=3 cap=3 batch=2.0 rate=2.0 progress=0.0
+34473 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.6343323 AMMO stage=3 held=3 cap=4 batch=1.0 rate=0.5 progress=0.0
+34489 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.65099895 AMMO stage=4 held=3 cap=9 batch=1.0 rate=0.5 progress=0.008333334
+34504 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.6676656 TICK phase=1 damage=100.0 hull=10.299805 same=true
+34505 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.6676656 AMMO stage=5 held=3 cap=4 batch=1.0 rate=0.5 progress=0.016666668
+34602 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.7676655 TICK phase=1 damage=100.0 hull=10.299805 same=true
+34682 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.85099876 RECOVERY spread=3.833334
+34698 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.8676654 TICK phase=1 damage=100.0 hull=10.299805 same=true
+34793 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=0.9676653 TICK phase=1 damage=100.0 hull=10.299805 same=true
+34858 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=BEFORE volley=SELECTED_FLIGHT side=player id=lightac baseDamage=50.00 damage=50.00 fluxBefore=90.00 fluxAfter=130.00 fluxDelta=40.00 getterFlux=40.00
+34858 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=BEFORE volley=SELECTED_FLIGHT side=npc id=lightac baseDamage=50.00 damage=50.00 fluxBefore=90.00 fluxAfter=130.00 fluxDelta=40.00 getterFlux=40.00
+34889 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.0676652 TICK phase=1 damage=100.0 hull=10.299805 same=true
+34971 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.1509985 RECOVERY spread=2.633335
+34989 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.1676651 TICK phase=1 damage=100.0 hull=10.299805 same=true
+35083 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.267665 TICK phase=1 damage=100.0 hull=10.299805 same=true
+35132 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.317665 SHOT id=lightdualac n=3 damage=95.0 flux=275.0 spread=5.0333357
+35181 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.3676649 TICK phase=1 damage=100.0 hull=10.299805 same=true
+35278 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.4676648 TICK phase=1 damage=100.0 hull=10.299805 same=true
+35312 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.5009981 SHOT id=railgun n=2 damage=113.0 flux=214.0 spread=0.0
+35325 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.5176648 SHOT id=lightdualac n=4 damage=95.0 flux=275.0 spread=7.966669
+35362 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.5509981 BEAM phase=1 rate=60.000057 range=1000.0 length=1000.0 same=true
+35373 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.5676647 TICK phase=2 damage=180.0 hull=18.54004 same=true
+35439 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=BEFORE volley=CROSS_IMPACT side=player id=lightac baseDamage=50.00 damage=50.00 fluxBefore=130.00 fluxAfter=170.00 fluxDelta=40.00 getterFlux=40.00
+35440 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=BEFORE volley=CROSS_IMPACT side=npc id=lightac baseDamage=50.00 damage=50.00 fluxBefore=130.00 fluxAfter=170.00 fluxDelta=40.00 getterFlux=40.00
+35471 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.6676646 TICK phase=2 damage=180.0 hull=18.54004 same=true
+35521 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] CHANGE from=BEFORE action=Apply paused=true deployed=true
+35523 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] BASE phase=APPLIED id=lightac damage=137.00 range=1150.00 projectileRange=1150.00 flux=93.00 derivedDamage=137.00 dps=274.00 fluxPerSecond=186.00 fluxPerDamage=0.6788
+35523 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=APPLIED side=player id=lightac itu=false sharedSpec=true damage=137.00 damageMult=1.000 range=1150.00 flux=93.00
+35523 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=APPLIED side=npc id=lightac itu=true sharedSpec=true damage=137.00 damageMult=1.000 range=1380.00 flux=93.00
+35523 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] BASE phase=APPLIED id=lightmortar damage=75.00 range=700.00 projectileRange=700.00 flux=50.00 derivedDamage=75.00 dps=75.00 fluxPerSecond=50.00 fluxPerDamage=0.6667
+35523 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=APPLIED side=player id=lightmortar itu=false sharedSpec=true damage=75.00 damageMult=1.000 range=700.00 flux=50.00
+35524 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=APPLIED side=npc id=lightmortar itu=true sharedSpec=true damage=75.00 damageMult=1.000 range=840.00 flux=50.00
+35524 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] AIRBORNE from=BEFORE to=APPLIED side=player test=range active=true launch=50.00 now=50.00 launchRange=700.00
+35524 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] AIRBORNE from=BEFORE to=APPLIED side=npc test=range active=true launch=50.00 now=50.00 launchRange=840.00
+35524 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] AIRBORNE from=BEFORE to=APPLIED side=player test=impact active=true launch=50.00 now=50.00 launchRange=700.00
+35524 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] AIRBORNE from=BEFORE to=APPLIED side=npc test=impact active=true launch=50.00 now=50.00 launchRange=840.00
+35524 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.7176646 SHOT id=lightdualac n=5 damage=95.0 flux=275.0 spread=10.0
+35569 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.7676646 TICK phase=2 damage=180.0 hull=18.54004 same=true
+35647 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=BEFORE now=APPLIED side=player id=lightmortar lastBright=715.40 firstFade=723.92 launchRange=700.00 launchDamage=75.00
+35662 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.8676645 TICK phase=2 damage=180.0 hull=18.54004 same=true
+35711 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=BEFORE now=APPLIED side=player id=lightac lastBright=693.33 firstFade=706.67 launchRange=700.00 launchDamage=50.00
+35761 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=1.9676644 TICK phase=2 damage=180.0 hull=18.54004 same=true
+35859 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.0679975 TICK phase=2 damage=180.0 hull=18.54004 same=true
+35883 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=BEFORE now=APPLIED side=npc id=lightac lastBright=826.93 firstFade=840.27 launchRange=840.00 launchDamage=50.00
+35908 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=BEFORE now=APPLIED side=npc id=lightmortar lastBright=851.84 firstFade=860.35 launchRange=840.00 launchDamage=75.00
+35956 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.1679974 TICK phase=2 damage=180.0 hull=18.601562 same=true
+35957 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=BEFORE now=APPLIED side=npc id=lightac damage=50.00 shield=false
+35957 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=BEFORE now=APPLIED side=npc id=lightac armor=-0.00 hull=50.00 shield=0.00
+35957 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=BEFORE now=APPLIED side=player id=lightac damage=50.00 shield=false
+35957 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=BEFORE now=APPLIED side=player id=lightac armor=-0.00 hull=50.00 shield=0.00
+35972 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=APPLIED target=player hpLost=50.00
+35972 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=APPLIED target=npc hpLost=50.00
+36057 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.2679973 TICK phase=2 damage=180.0 hull=18.54004 same=true
+36151 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.3679972 TICK phase=2 damage=180.0 hull=18.54004 same=true
+36249 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.467997 TICK phase=2 damage=180.0 hull=18.54004 same=true
+36327 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.5513306 BEAM phase=2 rate=94.999954 range=1250.0 length=1250.0 same=true
+36342 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.567997 TICK phase=3 damage=100.0 hull=10.299805 same=true
+36444 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.667997 TICK phase=3 damage=100.0 hull=10.299805 same=true
+36475 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=APPLIED volley=IMPACT side=player id=lightac baseDamage=137.00 damage=137.00 fluxBefore=170.00 fluxAfter=263.00 fluxDelta=93.00 getterFlux=93.00
+36475 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=APPLIED volley=IMPACT side=npc id=lightac baseDamage=137.00 damage=137.00 fluxBefore=170.00 fluxAfter=263.00 fluxDelta=93.00 getterFlux=93.00
+36536 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.7679968 TICK phase=3 damage=100.0 hull=10.299805 same=true
+36634 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.8679972 TICK phase=3 damage=100.0 hull=10.299805 same=true
+36728 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=2.9679985 TICK phase=3 damage=100.0 hull=10.299805 same=true
+36825 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.0679998 TICK phase=3 damage=100.0 hull=10.299805 same=true
+36923 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.1680012 TICK phase=3 damage=100.0 hull=10.299805 same=true
+36971 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.2180018 SHOT id=lightdualac n=6 damage=50.0 flux=355.0 spread=3.2500012
+36987 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=APPLIED now=APPLIED side=npc id=lightac damage=137.00 shield=false
+36987 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=APPLIED now=APPLIED side=npc id=lightac armor=0.00 hull=137.00 shield=0.00
+36987 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=APPLIED now=APPLIED side=player id=lightac damage=137.00 shield=false
+36987 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=APPLIED now=APPLIED side=player id=lightac armor=0.00 hull=137.00 shield=0.00
+37003 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=APPLIED target=player hpLost=137.00
+37003 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=APPLIED target=npc hpLost=137.00
+37020 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.2680025 TICK phase=3 damage=100.0 hull=10.299805 same=true
+37069 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.3180032 SHOT id=lightdualac n=7 damage=50.0 flux=355.0 spread=4.6000013
+37119 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.3680038 TICK phase=3 damage=100.0 hull=10.299805 same=true
+37151 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.4013376 SHOT id=railgun n=3 damage=100.0 flux=304.0 spread=0.0
+37214 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.4680052 TICK phase=3 damage=100.0 hull=10.299805 same=true
+37294 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.5513396 BEAM phase=3 rate=59.99946 range=1000.0 length=1000.0 same=true
+37310 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.5680065 TICK phase=4 damage=100.0 hull=10.299805 same=true
+37408 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.6680079 TICK phase=4 damage=100.0 hull=10.299805 same=true
+37506 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=APPLIED volley=CONTROL_FLIGHT side=player id=lightmortar baseDamage=75.00 damage=75.00 fluxBefore=263.00 fluxAfter=313.00 fluxDelta=50.00 getterFlux=50.00
+37506 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=APPLIED volley=CONTROL_FLIGHT side=npc id=lightmortar baseDamage=75.00 damage=75.00 fluxBefore=263.00 fluxAfter=313.00 fluxDelta=50.00 getterFlux=50.00
+37506 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.7680092 TICK phase=4 damage=100.0 hull=10.299805 same=true
+37603 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=3.8680105 TICK phase=4 damage=100.0 hull=7.5341797 same=true
+38089 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=APPLIED volley=SELECTED_FLIGHT side=player id=lightac baseDamage=137.00 damage=137.00 fluxBefore=313.00 fluxAfter=406.00 fluxDelta=93.00 getterFlux=93.00
+38090 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=APPLIED volley=SELECTED_FLIGHT side=npc id=lightac baseDamage=137.00 damage=137.00 fluxBefore=313.00 fluxAfter=406.00 fluxDelta=93.00 getterFlux=93.00
+38667 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=APPLIED volley=CROSS_IMPACT side=player id=lightac baseDamage=137.00 damage=137.00 fluxBefore=406.00 fluxAfter=499.00 fluxDelta=93.00 getterFlux=93.00
+38667 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=APPLIED volley=CROSS_IMPACT side=npc id=lightac baseDamage=137.00 damage=137.00 fluxBefore=406.00 fluxAfter=499.00 fluxDelta=93.00 getterFlux=93.00
+38746 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] CHANGE from=APPLIED action=Reset paused=true deployed=true
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] BASE phase=RESET id=lightac damage=50.00 range=700.00 projectileRange=700.00 flux=40.00 derivedDamage=50.00 dps=100.00 fluxPerSecond=80.00 fluxPerDamage=0.8000
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=RESET side=player id=lightac itu=false sharedSpec=true damage=50.00 damageMult=1.000 range=700.00 flux=40.00
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=RESET side=npc id=lightac itu=true sharedSpec=true damage=50.00 damageMult=1.000 range=840.00 flux=40.00
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] BASE phase=RESET id=lightmortar damage=75.00 range=700.00 projectileRange=700.00 flux=50.00 derivedDamage=75.00 dps=75.00 fluxPerSecond=50.00 fluxPerDamage=0.6667
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=RESET side=player id=lightmortar itu=false sharedSpec=true damage=75.00 damageMult=1.000 range=700.00 flux=50.00
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] MOUNT phase=RESET side=npc id=lightmortar itu=true sharedSpec=true damage=75.00 damageMult=1.000 range=840.00 flux=50.00
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] AIRBORNE from=APPLIED to=RESET side=player test=range active=true launch=137.00 now=137.00 launchRange=1150.00
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] AIRBORNE from=APPLIED to=RESET side=npc test=range active=true launch=137.00 now=137.00 launchRange=1380.00
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] AIRBORNE from=APPLIED to=RESET side=player test=impact active=true launch=137.00 now=137.00 launchRange=1150.00
+38747 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] AIRBORNE from=APPLIED to=RESET side=npc test=impact active=true launch=137.00 now=137.00 launchRange=1380.00
+38875 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=APPLIED now=RESET side=player id=lightmortar lastBright=700.00 firstFade=708.33 launchRange=700.00 launchDamage=75.00
+39131 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=APPLIED now=RESET side=npc id=lightmortar lastBright=833.33 firstFade=841.67 launchRange=840.00 launchDamage=75.00
+39180 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=APPLIED now=RESET side=npc id=lightac damage=137.00 shield=false
+39180 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=APPLIED now=RESET side=npc id=lightac armor=0.00 hull=137.00 shield=0.00
+39181 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=APPLIED now=RESET side=player id=lightac damage=137.00 shield=false
+39181 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=APPLIED now=RESET side=player id=lightac armor=0.00 hull=137.00 shield=0.00
+39195 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=RESET target=player hpLost=137.00
+39195 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=RESET target=npc hpLost=137.00
+39373 [Thread-3] INFO  weaponlab.LiveProbe  - [SWL-10] t=5.7013683 END counts={arbalest=1, lightdualac=7, railgun=3}
+39489 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=APPLIED now=RESET side=player id=lightac lastBright=1146.67 firstFade=1160.00 launchRange=1150.00 launchDamage=137.00
+39696 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=RESET volley=IMPACT side=player id=lightac baseDamage=50.00 damage=50.00 fluxBefore=499.00 fluxAfter=539.00 fluxDelta=40.00 getterFlux=40.00
+39696 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=RESET volley=IMPACT side=npc id=lightac baseDamage=50.00 damage=50.00 fluxBefore=499.00 fluxAfter=539.00 fluxDelta=40.00 getterFlux=40.00
+39759 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=APPLIED now=RESET side=npc id=lightac lastBright=1373.33 firstFade=1386.67 launchRange=1380.00 launchDamage=137.00
+40211 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=RESET now=RESET side=npc id=lightac damage=50.00 shield=false
+40212 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=RESET now=RESET side=npc id=lightac armor=-0.00 hull=50.00 shield=0.00
+40212 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PACKET launchPhase=RESET now=RESET side=player id=lightac damage=50.00 shield=false
+40212 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HIT launchPhase=RESET now=RESET side=player id=lightac armor=-0.00 hull=50.00 shield=0.00
+40227 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=RESET target=player hpLost=50.00
+40227 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] HULL phase=RESET target=npc hpLost=50.00
+40729 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=RESET volley=CONTROL_FLIGHT side=player id=lightmortar baseDamage=75.00 damage=75.00 fluxBefore=539.00 fluxAfter=589.00 fluxDelta=50.00 getterFlux=50.00
+40730 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=RESET volley=CONTROL_FLIGHT side=npc id=lightmortar baseDamage=75.00 damage=75.00 fluxBefore=539.00 fluxAfter=589.00 fluxDelta=50.00 getterFlux=50.00
+41308 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=RESET volley=SELECTED_FLIGHT side=player id=lightac baseDamage=50.00 damage=50.00 fluxBefore=589.00 fluxAfter=629.00 fluxDelta=40.00 getterFlux=40.00
+41308 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] SHOT phase=RESET volley=SELECTED_FLIGHT side=npc id=lightac baseDamage=50.00 damage=50.00 fluxBefore=589.00 fluxAfter=629.00 fluxDelta=40.00 getterFlux=40.00
+42105 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=RESET now=RESET side=player id=lightmortar lastBright=700.00 firstFade=708.33 launchRange=700.00 launchDamage=75.00
+42168 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=RESET now=RESET side=player id=lightac lastBright=693.33 firstFade=706.67 launchRange=700.00 launchDamage=50.00
+42346 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=RESET now=RESET side=npc id=lightac lastBright=840.00 firstFade=853.33 launchRange=840.00 launchDamage=50.00
+42362 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] FLIGHT launchPhase=RESET now=RESET side=npc id=lightmortar lastBright=833.33 firstFade=841.67 launchRange=840.00 launchDamage=75.00
+42362 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] END result=PASS shots=22 impacts=10 ranges=12 crossings=8 staleFlux=0 failures=0

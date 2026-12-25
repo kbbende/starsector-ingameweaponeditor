@@ -1,0 +1,12 @@
+{
+  "variantId": "swl_range_ship",
+  "hullId": "hammerhead",
+  "displayName": "Firing range",
+  "fluxCapacitors": 10,
+  "fluxVents": 0,
+  "hullMods": [],
+  "weaponGroups": [
+    {"autofire": false, "mode": "LINKED", "weapons": {"WS 001": "lightac"}},
+    {"autofire": false, "mode": "LINKED", "weapons": {"WS 002": "lightmortar"}}
+  ]
+}

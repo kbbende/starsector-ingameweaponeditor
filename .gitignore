@@ -1,0 +1,20 @@
+# Isolated Starsector copy, saves, libraries and local test output
+/build/
+/saves/
+/screenshots/
+/starsector.log*
+*.jar
+*.class
+*.zip
+/dist/*
+!/dist/SharedWeaponLab-0.13.0.zip
+
+# Python and local editor state
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+.env
+.env.*

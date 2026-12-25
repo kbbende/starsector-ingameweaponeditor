@@ -1,0 +1,47 @@
+37639 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] APPLY id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+40441 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] OPEN campaign=false time=4.883342 id=lightac
+52356 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] RESET id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0]
+52357 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] EDIT campaign=false id=lightac modified=0
+61382 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] CLOSE paused=true elapsed=0.0
+68250 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] OPEN campaign=false time=4.883342 id=lightac
+74907 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] CLOSE paused=true elapsed=0.0
+83213 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 50.00   range 700.00   flux 40.00
+83213 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 50.00   range 840.00   flux 40.00
+84680 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 50.00   range 700.00   flux 40.00
+84680 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 50.00   range 840.00   flux 40.00
+85861 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] OPEN campaign=false time=7.0667043 id=lightac
+90236 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] APPLY id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+90237 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] EDIT campaign=false id=lightac modified=1
+99648 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] CLOSE paused=true elapsed=0.0
+100532 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 137.00   range 1150.00   flux 93.00
+100532 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 137.00   range 1380.00   flux 93.00
+102008 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 137.00   range 1150.00   flux 93.00
+102008 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 137.00   range 1380.00   flux 93.00
+103182 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] OPEN campaign=false time=9.2500305 id=lightac
+111034 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] RESET_ALL id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0]
+111034 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] EDIT campaign=false id=lightac modified=0
+111617 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] CLOSE paused=true elapsed=0.0
+112712 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 50.00   range 700.00   flux 40.00
+112712 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 50.00   range 840.00   flux 40.00
+114180 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 50.00   range 700.00   flux 40.00
+114181 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 50.00   range 840.00   flux 40.00
+115356 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] OPEN campaign=false time=11.433331 id=lightac
+125725 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] APPLY id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=188.0, range=700.0, projectileRange=700.0, flux=40.0]
+125725 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] EDIT campaign=false id=lightac modified=1
+126480 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] CLOSE paused=true elapsed=0.0
+127369 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 188.00   range 700.00   flux 40.00
+127369 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 188.00   range 840.00   flux 40.00
+128838 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 188.00   range 700.00   flux 40.00
+128838 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 188.00   range 840.00   flux 40.00
+130312 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 188.00   range 700.00   flux 40.00
+130312 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 188.00   range 840.00   flux 40.00
+131781 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 188.00   range 700.00   flux 40.00
+131781 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 188.00   range 840.00   flux 40.00
+133251 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 188.00   range 700.00   flux 40.00
+133251 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 188.00   range 840.00   flux 40.00
+134726 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 188.00   range 700.00   flux 40.00
+134726 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 188.00   range 840.00   flux 40.00
+136200 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE player   damage 188.00   range 700.00   flux 40.00
+136200 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE npc   damage 188.00   range 840.00   flux 40.00
+136799 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] PRACTICE complete
+148192 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0]

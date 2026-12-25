@@ -1,0 +1,2 @@
+name,id,type,tags,activationDays,activationCooldown,durationDays,deactivationDays,deactivationCooldown,unlockedAtStart,defaultForAIFleet,musicSuppression,uiOn,uiOff,uiLoop,worldOn,worldOff,worldLoop,icon,plugin,ai,desc,sortOrder
+Weapon Editor,swl_weapon_editor,DURATION,,0,0,0,0,0,TRUE,FALSE,,,,,,,,data/missions/swl_firing_range/icon.png,weaponlab.EditorAbility,,Edit shared weapon stats for this campaign.,2700

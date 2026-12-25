@@ -1,0 +1,42 @@
+6544 [Thread-3] INFO  com.fs.starfarer.combat.CombatMain  - Running with screen scale: 1.0
+39423 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=lightmortar reason=The current weapon no longer supports this saved setting: launchSpeed.
+39423 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=swltestbeam reason=This weapon ID is missing from the enabled game and mods.
+39423 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=fixture_missing_weapon_id_with_an_extremely_long_designation_for_the_campaign_weapon_editor reason=This weapon ID is missing from the enabled game and mods.
+39503 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=129.0, range=810.0, projectileRange=810.0, flux=58.0]
+39508 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=1300.0, range=1000.0, projectileRange=1000.0, flux=85.0]
+39511 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=5 weapons=163
+39523 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] LOAD new=false modified=5 manageable=5 lightac=Values[damage=129.0, range=810.0, projectileRange=810.0, flux=58.0]
+39859 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+39860 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0]
+40708 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=lightmortar reason=The current weapon no longer supports this saved setting: launchSpeed.
+40708 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=swltestbeam reason=This weapon ID is missing from the enabled game and mods.
+40708 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=fixture_missing_weapon_id_with_an_extremely_long_designation_for_the_campaign_weapon_editor reason=This weapon ID is missing from the enabled game and mods.
+40709 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=129.0, range=810.0, projectileRange=810.0, flux=58.0]
+40711 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=1300.0, range=1000.0, projectileRange=1000.0, flux=85.0]
+40711 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=5 weapons=163
+78844 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] REMOVE_INACTIVE id=fixture_missing_weapon_id_with_an_extremely_long_designation_for_the_campaign_weapon_editor
+99723 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] REMOVE_INACTIVE id=lightmortar
+104095 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+104095 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0]
+120894 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=1300.0, range=1000.0, projectileRange=1000.0, flux=85.0]
+120894 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=amsrm base=Values[damage=1000.0, range=1200.0, projectileRange=1200.0, flux=1000.0] live=Values[damage=700.0, range=900.0, projectileRange=900.0, flux=560.0]
+120895 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=breach base=Values[damage=150.0, range=1500.0, projectileRange=1500.0, flux=0.0] live=Values[damage=240.0, range=1500.0, projectileRange=1500.0, flux=45.0]
+120895 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=harpoon base=Values[damage=750.0, range=2500.0, projectileRange=2500.0, flux=0.0] live=Values[damage=750.0, range=2500.0, projectileRange=2500.0, flux=0.0]
+120895 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=4 weapons=163
+120895 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] LOAD new=false modified=4 manageable=4 lightac=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+120973 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0]
+120973 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=amsrm base=Values[damage=1000.0, range=1200.0, projectileRange=1200.0, flux=1000.0] live=Values[damage=1000.0, range=1200.0, projectileRange=1200.0, flux=1000.0]
+120974 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=breach base=Values[damage=150.0, range=1500.0, projectileRange=1500.0, flux=0.0] live=Values[damage=150.0, range=1500.0, projectileRange=1500.0, flux=0.0]
+120974 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=harpoon base=Values[damage=750.0, range=2500.0, projectileRange=2500.0, flux=0.0] live=Values[damage=750.0, range=2500.0, projectileRange=2500.0, flux=0.0]
+121034 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=1300.0, range=1000.0, projectileRange=1000.0, flux=85.0]
+121035 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=amsrm base=Values[damage=1000.0, range=1200.0, projectileRange=1200.0, flux=1000.0] live=Values[damage=700.0, range=900.0, projectileRange=900.0, flux=560.0]
+121035 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=breach base=Values[damage=150.0, range=1500.0, projectileRange=1500.0, flux=0.0] live=Values[damage=240.0, range=1500.0, projectileRange=1500.0, flux=45.0]
+121035 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=harpoon base=Values[damage=750.0, range=2500.0, projectileRange=2500.0, flux=0.0] live=Values[damage=750.0, range=2500.0, projectileRange=2500.0, flux=0.0]
+121035 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=4 weapons=163
+133602 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0]
+133602 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=amsrm base=Values[damage=1000.0, range=1200.0, projectileRange=1200.0, flux=1000.0] live=Values[damage=1000.0, range=1200.0, projectileRange=1200.0, flux=1000.0]
+133603 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=breach base=Values[damage=150.0, range=1500.0, projectileRange=1500.0, flux=0.0] live=Values[damage=150.0, range=1500.0, projectileRange=1500.0, flux=0.0]
+133603 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=harpoon base=Values[damage=750.0, range=2500.0, projectileRange=2500.0, flux=0.0] live=Values[damage=750.0, range=2500.0, projectileRange=2500.0, flux=0.0]
+213104 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=0 weapons=163
+213105 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] LOAD new=true modified=0 manageable=0 lightac=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+214655 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=0 weapons=163

@@ -1,0 +1,20 @@
+34614 [Thread-3] INFO  com.fs.starfarer.combat.CombatMain  - Running with screen scale: 1.25
+87675 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=lightmortar reason=The current weapon no longer supports this saved setting: missileTurn.
+87678 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=fixture_missing_weapon_id_with_an_extremely_long_designation_for_the_campaign_weapon_editor reason=This weapon ID is missing from the enabled game and mods.
+87699 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=129.0, range=810.0, projectileRange=810.0, flux=58.0]
+87700 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=1300.0, range=1000.0, projectileRange=1000.0, flux=85.0]
+87702 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=swltestbeam base=Values[damage=1000.0, range=800.0, projectileRange=800.0, flux=900.0] live=Values[damage=240.0, range=800.0, projectileRange=800.0, flux=45.0]
+87703 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=5 weapons=1164
+87706 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] LOAD new=false modified=5 manageable=5 lightac=Values[damage=129.0, range=810.0, projectileRange=810.0, flux=58.0]
+87821 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+87821 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0]
+87821 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=swltestbeam base=Values[damage=1000.0, range=800.0, projectileRange=800.0, flux=900.0] live=Values[damage=1000.0, range=800.0, projectileRange=800.0, flux=900.0]
+88074 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=lightmortar reason=The current weapon no longer supports this saved setting: missileTurn.
+88074 [Thread-3] WARN  weaponlab.CampaignWeapons  - [SWL-CAM] INACTIVE id=fixture_missing_weapon_id_with_an_extremely_long_designation_for_the_campaign_weapon_editor reason=This weapon ID is missing from the enabled game and mods.
+88074 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=129.0, range=810.0, projectileRange=810.0, flux=58.0]
+88075 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=1300.0, range=1000.0, projectileRange=1000.0, flux=85.0]
+88075 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=swltestbeam base=Values[damage=1000.0, range=800.0, projectileRange=800.0, flux=900.0] live=Values[damage=240.0, range=800.0, projectileRange=800.0, flux=45.0]
+88075 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=5 weapons=1164
+130468 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] RESET_ALL id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+130468 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] RESET_ALL id=reaper base=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0] live=Values[damage=4000.0, range=1200.0, projectileRange=1200.0, flux=0.0]
+130468 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] RESET_ALL id=swltestbeam base=Values[damage=1000.0, range=800.0, projectileRange=800.0, flux=900.0] live=Values[damage=1000.0, range=800.0, projectileRange=800.0, flux=900.0]

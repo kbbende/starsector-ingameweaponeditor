@@ -1,0 +1,6 @@
+{
+  "plugins": {
+    "swl_paused_editor": "weaponlab.CombatEditor",
+    "swl_restore_on_combat_change": "weaponlab.LabLifecycle$CombatGuard"
+  }
+}

@@ -1,0 +1,6 @@
+22752 [Thread-3] INFO  weaponlab.AutofireProbe  - [SWL-AI] START id=lightag distance=1050 stock=true mode=STANDARD
+24199 [Thread-3] INFO  weaponlab.AutofireProbe  - [SWL-AI] SAMPLE phase=0 range=700.0 mode=STANDARD only=false auto=true tracked=0 decisions=0 shots=0 flux=0.0
+25590 [Thread-3] INFO  weaponlab.AutofireProbe  - [SWL-AI] SAMPLE phase=1 range=1350.0 mode=STANDARD only=false auto=true tracked=81 decisions=67 shots=5 flux=150.0
+26993 [Thread-3] INFO  weaponlab.AutofireProbe  - [SWL-AI] SAMPLE phase=2 range=1350.0 mode=ONLY only=true auto=true tracked=87 decisions=87 shots=6 flux=330.0
+28393 [Thread-3] INFO  weaponlab.AutofireProbe  - [SWL-AI] SAMPLE phase=3 range=1350.0 mode=STANDARD only=false auto=true tracked=87 decisions=87 shots=6 flux=510.0
+29795 [Thread-3] INFO  weaponlab.AutofireProbe  - [SWL-AI] SAMPLE phase=4 range=700.0 mode=STANDARD only=false auto=true tracked=3 decisions=3 shots=0 flux=510.0

@@ -1,0 +1,38 @@
+66181 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] APPLY id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+97660 [Thread-3] INFO  swlprobe.CampaignProbe  - [SWL-PROBE] owner=0 itu=false id=lightac projectileDamage=137.0 range=1150.0 getterFlux=93.0 actualFlux=93.0
+97661 [Thread-3] INFO  swlprobe.CampaignProbe  - [SWL-PROBE] owner=1 itu=true id=lightac projectileDamage=137.0 range=1380.0 getterFlux=93.0 actualFlux=93.0
+32006 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+32007 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=1 weapons=118
+32147 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0]
+32392 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+32392 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=1 weapons=118
+46858 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0]
+46859 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=0 weapons=118
+77879 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] APPLY id=taclaser base=Values[damage=100.0, range=1000.0, projectileRange=1000.0, flux=60.0] live=Values[damage=211.0, range=1200.0, projectileRange=1200.0, flux=87.0]
+90647 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=taclaser base=Values[damage=100.0, range=1000.0, projectileRange=1000.0, flux=60.0] live=Values[damage=100.0, range=1000.0, projectileRange=1000.0, flux=60.0]
+90647 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+90647 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=1 weapons=118
+112203 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] RESET id=lightac base=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0] live=Values[damage=50.0, range=700.0, projectileRange=700.0, flux=40.0]
+43525 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+43526 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=1 weapons=163
+43664 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+43929 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+43929 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=1 weapons=163
+75544 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] APPLY id=taclaser base=Values[damage=100.0, range=1000.0, projectileRange=1000.0, flux=60.0] live=Values[damage=211.0, range=1200.0, projectileRange=1200.0, flux=87.0]
+76869 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] RESET_ALL id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+76870 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] RESET_ALL id=taclaser base=Values[damage=100.0, range=1000.0, projectileRange=1000.0, flux=60.0] live=Values[damage=100.0, range=1000.0, projectileRange=1000.0, flux=60.0]
+91965 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=taclaser base=Values[damage=100.0, range=1000.0, projectileRange=1000.0, flux=60.0] live=Values[damage=211.0, range=1200.0, projectileRange=1200.0, flux=87.0]
+91965 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=1 weapons=163
+97964 [Thread-3] INFO  swlprobe.CampaignProbe  - [SWL-PROBE] owner=0 itu=false id=lightac projectileDamage=65.0 range=810.0 getterFlux=58.0 actualFlux=58.0
+97964 [Thread-3] INFO  swlprobe.CampaignProbe  - [SWL-PROBE] owner=1 itu=true id=lightac projectileDamage=65.0 range=972.00006 getterFlux=58.0 actualFlux=58.0
+101858 [Thread-3] INFO  swlprobe.CampaignProbe  - [SWL-PROBE] id=taclaser range=1400.0 seconds=2.0000129 hullLoss=434.6582 actualDps=217.3277 actualFluxPerSecond=87.000084
+47174 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+47175 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=1 weapons=163
+47280 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+47513 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+47513 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] READY overrides=1 weapons=163
+53370 [Thread-3] INFO  swlprobe.CampaignProbe  - [SWL-PROBE] owner=0 itu=false id=lightac projectileDamage=137.0 range=1150.0 getterFlux=93.0 actualFlux=93.0
+53370 [Thread-3] INFO  swlprobe.CampaignProbe  - [SWL-PROBE] owner=1 itu=true id=lightac projectileDamage=137.0 range=1380.0 getterFlux=93.0 actualFlux=93.0
+57270 [Thread-3] INFO  swlprobe.CampaignProbe  - [SWL-PROBE] id=taclaser range=1200.0 seconds=2.0000129 hullLoss=205.9961 actualDps=102.99738 actualFluxPerSecond=59.999615
+29562 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] START game=Starsector 0.98.5a-RC9 mission=swl_firing_range player=Reference npc=Long View
+39301 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] END result=STALE_FLUX shots=22 impacts=10 ranges=12 crossings=8 staleFlux=6 failures=0

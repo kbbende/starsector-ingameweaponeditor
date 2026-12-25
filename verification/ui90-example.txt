@@ -1,0 +1,53 @@
+Shared Weapon Lab | Campaign edits
+Weapon IDs: 5
+
+Match the exact id in data/weapons/weapon_data.csv.
+Values are absolute: enabled baseline -> applied value, before ship bonuses.
+Inactive entries are stored only. Skip them when editing files.
+CSV names in quotes are column headers. Preserve all unrelated cells and rows.
+Check overlapping mod rows and scripts before editing. A spec and its CSV can have different sources.
+For non-CSV changes, follow the weapon .wpn and its projectileSpecId to the .proj.
+Unlimited ammo uses an empty ammo cell. Reload seconds = reload size / ammo per second.
+
+------------------------------------------------------------
+Unavailable weapon  [id=fixture_missing_weapon_id_with_an_extremely_long_designation_for_the_campaign_weapon_editor]
+Origin: Unknown
+Inactive: This weapon ID is missing from the enabled game and mods.
+Saved fields: {opCost=2.0}
+
+------------------------------------------------------------
+Light Autocannon  [id=lightac]
+Origin: Vanilla (Starsector)
+Active source: Shared Weapon Lab baseline fixture [swl_test_baseline]  mods/swl_test_baseline/
+  CSV "damage/shot"  65 -> 129   (Damage / projectile)
+
+------------------------------------------------------------
+Light Mortar  [id=lightmortar]
+Origin: Vanilla (Starsector)
+Inactive: The current weapon no longer supports this saved setting: missileTurn.
+Saved fields: {damage=700.0, range=900.0, flux=560.0, missileTurn=350.0, missileSpeed=800.0, armSeconds=0.1, deceleration=1400.0, launchSpeed=300.0, acceleration=1500.0, turnAcceleration=1100.0, missileHp=375.0, flightSeconds=2.0, fizzleAtRange=0}
+
+------------------------------------------------------------
+Reaper-class Torpedo  [id=reaper]
+Origin: Vanilla (Starsector)
+  CSV "damage/shot"  4000 -> 1300   (Damage / missile)
+  CSV "range"  1200 -> 1000   (Range (su))
+  CSV "energy/shot"  0 -> 85   (Flux / shot)
+  CSV "emp"  0 -> 50   (EMP / missile)
+  CSV "impact"  75 -> 90   (Impact strength)
+  .proj fadeTime  0.5 -> 0.25   (Fade time (s))
+  CSV "launch speed"  100 -> 200   (Launch (su/s))
+  CSV "flight time"  3.5 -> 2.5   (Powered flight (s))
+  .proj armingTime  0.5 -> 0.2   (Arming time (s))
+  .proj flameoutTime  3 -> 1   (Flameout (s))
+  .proj explosionSpec.radius  175 -> 350   (Blast radius (su))
+  .proj explosionSpec.coreRadius  75 -> 130   (Blast core (su))
+  .proj explosionSpec (check damage falloff)  0 -> 150   (Damage at edge)
+  .proj explosionSpec.duration  0.1 -> 0.3   (Blast duration (s))
+  CSV "type"  HIGH_EXPLOSIVE -> KINETIC   (Damage type)
+
+------------------------------------------------------------
+Lab Test Beam  [id=swltestbeam]
+Origin: Shared Weapon Lab baseline fixture [swl_test_baseline]  mods/swl_test_baseline/
+  CSV "damage/second"  1000 -> 240   (Damage / second)
+  CSV "energy/second"  900 -> 45   (Flux / second)

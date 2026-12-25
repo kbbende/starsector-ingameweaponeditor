@@ -1,0 +1,20 @@
+Shared Weapon Lab | Campaign edits
+Weapon IDs: 2
+
+Match the exact id in data/weapons/weapon_data.csv.
+Values are absolute: enabled baseline -> applied value, before ship bonuses.
+Inactive entries are stored only. Skip them when editing files.
+CSV names in quotes are column headers. Preserve all unrelated cells and rows.
+Check overlapping mod rows and scripts before editing. A spec and its CSV can have different sources.
+For non-CSV changes, follow the weapon .wpn and its projectileSpecId to the .proj.
+Unlimited ammo uses an empty ammo cell. Reload seconds = reload size / ammo per second.
+
+------------------------------------------------------------
+Heavy Autocannon  [id=heavyac]
+Origin: Vanilla (Starsector)
+  .wpn barrelMode  ALTERNATING -> LINKED   (Barrel mode)
+
+------------------------------------------------------------
+Pulse Laser  [id=pulselaser]
+Origin: Vanilla (Starsector)
+  CSV "hints"  none -> PD_ONLY   (Point defense. Replace only PD, PD_ALSO and PD_ONLY. Preserve all other hints.)

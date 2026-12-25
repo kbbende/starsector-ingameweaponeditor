@@ -1,0 +1,13 @@
+47917 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] LOAD new=false modified=0 manageable=0 lightac=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+68313 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] OPEN campaign=true time=1.1499996 id=swarmer
+85434 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] APPLY id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+85434 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] EDIT campaign=true id=lightac modified=1
+91268 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] CLOSE paused=true elapsed=0.0
+92362 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] OPEN campaign=true time=1.1499996 id=lightac
+94810 [Thread-3] INFO  weaponlab.CombatEditor  - [SWL-UI] CLOSE paused=true elapsed=0.0
+95679 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] MANUAL exit campaign=true sim=false modified=1 lightac=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+96162 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] RETURN modified=1
+154556 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LEAVE id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+154558 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] LOAD new=false modified=0 manageable=0 lightac=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0]
+165810 [Thread-3] INFO  weaponlab.CampaignWeapons  - [SWL-CAM] LOAD id=lightac base=Values[damage=65.0, range=810.0, projectileRange=810.0, flux=58.0] live=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]
+165810 [Thread-3] INFO  weaponlab.BattleAudit  - [SWL-90] LOAD new=false modified=1 manageable=1 lightac=Values[damage=137.0, range=1150.0, projectileRange=1150.0, flux=93.0]

@@ -1,0 +1,5 @@
+Two Hammerheads carry a Light Autocannon and a Light Mortar apiece. The opposing destroyer also carries an Integrated Targeting Unit.
+
+For manual testing, pause with Space and press Ctrl+Shift+E. Apply or Reset switches to a 10-second Light Autocannon drill. Each edit restarts the timer. Done leaves combat paused. Resume with Space.
+
+Deploy your ship and let the range controller fly both ships. It fires the actual mounted guns, edits the autocannon while rounds are airborne, then restores its original specifications. The mortar fires as a control. The fight ends automatically. Look for [SWL] in starsector.log for shot, impact, flight distance and flux measurements.
