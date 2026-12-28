@@ -2,7 +2,7 @@ name: Publish Shared Weapon Lab 1.0.0
 on:
   push:
     branches: [main]
-    paths: ['dist/SharedWeaponLab-1.0.0.zip']
+    paths: ['.github/workflows/release-1.0.0.yml']
 
 permissions:
   contents: write
@@ -18,9 +18,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          if gh release view v1.0.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then exit 0; fi
           file=SharedWeaponLab-1.0.0.zip
-          gh api -H 'Accept: application/vnd.github.raw+json' \
-            "repos/$GITHUB_REPOSITORY/contents/dist/$file?ref=$GITHUB_SHA" > "$file"
+          curl --fail --silent --show-error --retry 3 --output "$file" \
+            "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/dist/$file"
           echo "2ccb3eff8c93bba52b558a0cc68be35ea8303c918f83b1cc044aadd9b9802a30  $file" | sha256sum --check
           cat > notes.md <<'NOTES'
           Shared Weapon Lab 1.0.0 targets **Starsector 0.98.5a-RC9**. No additional libraries are required.
