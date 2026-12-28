@@ -2,7 +2,7 @@
   "id": "shared_weapon_lab",
   "name": "Shared Weapon Lab",
   "author": "Shared Weapon Lab contributors",
-  "version": "0.13.0",
+  "version": "1.0.0",
   "description": "Edit weapon damage, EMP, range, flux, ammo, barrel modes, timing, spread, aiming, point defense, travel, missile flight, explosions and OP costs per campaign. Open from a weapon's Codex page in refit, the ability bar, or Ctrl+Shift+E on the campaign map or in paused combat. Includes a firing-range mission.",
   "gameVersion": "0.98.5a-RC9",
   "jars": ["jars/shared-weapon-lab.jar"],

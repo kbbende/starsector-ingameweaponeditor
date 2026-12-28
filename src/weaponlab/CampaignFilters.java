@@ -20,6 +20,7 @@ final class CampaignFilters {
     private final Map<Group, Set<String>> selected = new EnumMap<>(Group.class);
     private final Map<Group, Integer> pages = new EnumMap<>(Group.class);
     private final Map<Group, Map<String, Integer>> counts = new EnumMap<>(Group.class);
+    private final Map<String, WeaponSearch> searches = new HashMap<>();
     private final Map<String, Map<Group, Set<String>>> tags = new HashMap<>();
 
     CampaignFilters() {
@@ -37,7 +38,9 @@ final class CampaignFilters {
     void index(List<Entry> catalog) {
         counts.values().forEach(Map::clear);
         tags.clear();
+        searches.clear();
         for (Entry entry : catalog) {
+            searches.put(entry.id(), WeaponSearch.index(entry));
             WeaponSpecAPI spec = entry.spec();
             Map<Group, Set<String>> row = new EnumMap<>(Group.class);
             if (spec == null) {
@@ -45,7 +48,7 @@ final class CampaignFilters {
             } else {
                 String design = spec.getManufacturer();
                 row.put(Group.DESIGN, Set.of(design == null || design.isBlank() ? "Common" : design));
-                boolean fighter = spec.getAIHints().contains(AIHints.SYSTEM) && spec.getPrimaryRoleStr() != null
+                boolean fighter = spec.getAIHints() != null && spec.getAIHints().contains(AIHints.SYSTEM) && spec.getPrimaryRoleStr() != null
                         && spec.getPrimaryRoleStr().endsWith("(Fighter)");
                 row.put(Group.SIZE, Set.of(fighter ? "Fighter" : title(String.valueOf(spec.getSize()))));
                 Set<String> types = new LinkedHashSet<>();
@@ -70,6 +73,7 @@ final class CampaignFilters {
     int count() { return selected.values().stream().mapToInt(Set::size).sum(); }
     void clear() { selected.values().forEach(Set::clear); pages.clear(); }
     boolean matches(Entry entry) { return matches(tags.get(entry.id())); }
+    boolean matches(Entry entry, String[] terms) { return matches(entry) && searches.get(entry.id()).matches(terms); }
     boolean matches(Map<Group, Set<String>> row) {
         for (var group : selected.entrySet())
             if (!group.getValue().isEmpty() && Collections.disjoint(group.getValue(), row.get(group.getKey()))) return false;

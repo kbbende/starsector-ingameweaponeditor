@@ -1,10 +1,10 @@
 # Shared Weapon Lab development roadmap
 
-**0.13.0 adds barrel modes with live combat measurements.** The [field coverage report](verification/COVERAGE-0.13.md) tracks the remaining 1.0 work. The target remains editing relevant base stats by weapon family, with normal game bonuses on every copy.
+**[1.0.0 verification](verification/RELEASE-1.0.md)** covers the packaged editor with vanilla data, an alternate baseline, UAF and DME. The [coverage table](verification/COVERAGE-1.0.md) separates editable fields from measured combat behavior. Full coverage of every gameplay field remains open.
 
 ## What works today
 
-| Area | Evidence through 0.13.0 | Remaining gap |
+| Area | Evidence through 1.0.0 | Remaining gap |
 |---|---|---|
 | Campaign and refit | Search, Modified, edits by ID, original values, units, colored differences, rate previews, Apply and both resets. The F2 Codex link opens the selected weapon. | The ship-wide flux total refreshes after reselecting the ship. |
 | Stat coverage | Grouped, scrollable fields support damage, range, flux, ammo supply, capacity, batch size, rate, linked reload time, firing cycles, barrel modes, aiming, damage type, EMP, impact, travel and collision behavior. | Flight, engine, HP and blast controls depend on per-ID ownership. Fitting checks cover the active fleet. Scripted and shared payloads have limits. The ordinary projectile full-charge flag has no observed effect. |
@@ -107,8 +107,14 @@ All 153 functional vanilla IDs expose Standard, PD, Dual and PD only. The [new t
 
 Four patterns are available on 14 projectile weapons and 15 direct missile launchers. [Both mission runs](verification/BARRELS-0.13.md) checked individual muzzle positions, round counts, ammunition, flux, mid-burst changes and Reset. The form shows flux for a full cycle because the RC9 cost getter omits simultaneous barrels. Special launchers and weapons with unequal mount counts still need separate testing.
 
-### 1.0 — Verify the packaged release
+### 0.14 — Mod compatibility, delivered for the two sample packs
 
-Run the campaign, refit, save-switching and paused-combat checks against the packaged mod on Starsector 0.98.5a-RC9 and Java 17. Repeat with vanilla data and the mod fixtures. Confirm a repeatable ZIP with no game libraries or test probes. Update the [reproduction guide](GUIDE.md) and attach the measurement logs.
+The editor indexes loaded weapon specs and source mods without a per-pack patch. The [compatibility test](verification/COMPATIBILITY-0.14.md) checked 343 editable weapons across UAF and DME. It found and reproduced eight zero-shot defaults and verified the fix. Live fire covered one gun from each pack. Custom scripts, changes to shared specs after load and additional packs remain open.
 
-**Release criterion** — Publish the field-by-family coverage table and its combat evidence. All relevant gameplay stats must be editable and verified wherever applicable before claiming feature completeness. A documented blocker remains a gap. Campaign, refit and paused combat must agree on each ID's base values, preserve normal bonuses and save isolation, and honor the documented timing of each change.
+### 1.0 — Packaged release and verification
+
+The [release report](verification/RELEASE-1.0.md) covers campaign, refit, save switching and paused simulation on Starsector 0.98.5a-RC9 and Java 17. The range passed on both baselines. All 343 editable IDs in UAF and DME passed the edit and reset check. The ZIP is reproducible and contains no game libraries or test probes.
+
+### Remaining work toward complete field coverage
+
+Track the [field-by-family table](verification/COVERAGE-1.0.md) and its combat evidence. All relevant gameplay stats must be editable and verified wherever applicable before claiming feature completeness. A documented blocker remains a gap. Campaign, refit and paused combat must agree on each ID's base values, preserve normal bonuses and save isolation, and honor the documented timing of each change.

@@ -1,10 +1,10 @@
 # Shared Weapon Lab guide and test results
 
-Version **0.13.0** adds barrel modes for 29 vanilla weapons. The editor previews full-cycle flux and damage. See the [combat measurements](verification/BARRELS-0.13.md), [field coverage by family](verification/COVERAGE-0.13.md) and [roadmap](ROADMAP.md).
+Version **1.0.0** targets Starsector **0.98.5a-RC9**. See the [release checks](verification/RELEASE-1.0.md), [UAF and DME setup](verification/COMPATIBILITY-0.14.md), [field coverage](verification/COVERAGE-1.0.md) and [roadmap](ROADMAP.md).
 
 ## Campaign editor
 
-Extract [SharedWeaponLab-0.13.0.zip](dist/SharedWeaponLab-0.13.0.zip) into the game's `mods` directory, enable **Shared Weapon Lab** in the launcher, and load a campaign. When upgrading, replace the previous SharedWeaponLab folder. The editor reads campaign overrides from earlier releases through 0.12.0.
+Extract [SharedWeaponLab-1.0.0.zip](dist/SharedWeaponLab-1.0.0.zip) into the game's `mods` directory, enable **Shared Weapon Lab** in the launcher, and load a campaign. When upgrading, replace the previous SharedWeaponLab folder. The editor reads campaign overrides from earlier releases through 0.14.0.
 
 In **Refit**, hover over a fitted weapon until its tooltip appears, press **F2**, then click **Edit weapon stats** under **Related entries**. This opens the editor for that exact weapon ID inside the Codex. Use the Codex back arrow to return to its weapon page, or close the Codex with the **×** to return to refit. Use the filters at the bottom to narrow the weapon list by design, size, type or damage. The original weapon page retains the game's description, primary data and other related entries.
 
@@ -20,7 +20,7 @@ Compare **Original** with **Edited** and click **Apply** to commit. A changed ro
 
 The read-only rows below the inputs preview **Average DPS**, **Average flux / s**, and **Flux / damage** as you type. They cover one complete firing cycle, including bursts and delays, before ship bonuses. Continuous beams already show the two rates in their editable fields. Lower flux per damage is better. A dash means the ratio is undefined or an input is incomplete. At zero damage the stock Codex shows 0.0 for the ratio, while the editor shows a dash.
 
-In the map editor, search by display name or weapon ID. **Modified** lists the IDs changed in the current campaign. **Reset Weapon** restores the selected ID. **Reset All** asks for confirmation, then restores all IDs in this campaign. **Cancel** preserves your draft. **Done** returns to the map. Use the normal game save command to keep your changes on disk.
+In the map editor, search by display name, weapon ID, source mod name, source ID or initials. Terms can appear in any order. For example, `horn dme` finds the Horn Attack Gun in Dassault-Mikoyan Engineering. The label next to the weapon ID identifies the loaded spec. The exported report also checks the spreadsheets for overlapping rows. **Modified** lists the IDs changed in the current campaign. **Reset Weapon** restores the selected ID. **Reset All** asks for confirmation, then restores all IDs in this campaign. **Cancel** preserves your draft. **Done** returns to the map. Use the normal game save command to keep your changes on disk.
 
 Projectile damage is per projectile, range is in game units (su), and firing flux is per projectile. Beam damage and flux are rates per active second. Ordinary projectiles, beams and supported missile payloads expose all three. Special launchers can have independent targeting range and shot flux while their payload stays locked. Decorative mounts are read-only. Standard continuous beams have no ammo controls.
 
@@ -360,7 +360,7 @@ python3 lab.py build
 python3 lab.py test
 ```
 
-The current archive is [SharedWeaponLab-0.13.0.zip](dist/SharedWeaponLab-0.13.0.zip). The test command rebuilds the release and runs [draft, persistence and layout checks](verification/WeaponDraftTest.java) against its JAR without opening the game.
+The current archive is [SharedWeaponLab-1.0.0.zip](dist/SharedWeaponLab-1.0.0.zip). The test command rebuilds the release and runs [draft, persistence and layout checks](verification/WeaponDraftTest.java) against its JAR without opening the game.
 
 The default Linux game path is `$HOME/Applications/Games/Starsector/starsector game`. Set `STARSECTOR_HOME` to change it. The tested installation's `com.fs.starfarer.Version.versionOnly` is **0.98.5a-RC9**. The Linux launcher uses **Azul Zulu 17.0.10+7-LTS**, and the installed API has class-file major **61**. The build checks the game version and derives the compiler release from the API class header.
 
@@ -368,7 +368,7 @@ The bundled `javac --release 17` compiles the campaign editor, save lifecycle, m
 
 The API supplies getters for the derived statistics. [WeaponRates](src/weaponlab/WeaponRates.java) uses the spec APIs for cycle timing and costs. [RateCache](src/weaponlab/RateCache.java) isolates the RC9-specific update to the engine's public statistics fields. For positive flux at zero damage, it supplies the two flux rates directly because multiplying zero DPS by a ratio cannot recover the firing cost. Reset restores the loaded values. Recheck this adapter before targeting another game version.
 
-Repeated builds of 0.13.0 produced the same 167,846-byte archive, SHA-256 `1fc4e722968cf93ebb11ab7ea8f36f6152dd1ec2f0178f134699840547fcaef0`. All 63 packaged classes target Java 17. The test command now rebuilds twice and checks the archive for unexpected dependencies. Staging compares the extracted files with the ZIP.
+Repeated builds of 1.0.0 produced the same 171,256-byte archive, SHA-256 `2ccb3eff8c93bba52b558a0cc68be35ea8303c918f83b1cc044aadd9b9802a30`. All 64 packaged classes target Java 17. The test command now rebuilds twice and checks the archive for unexpected dependencies. Staging compares the extracted files with the ZIP.
 
 ## Installed-baseline measurements
 

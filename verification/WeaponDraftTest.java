@@ -347,6 +347,23 @@ public final class WeaponDraftTest {
         equal(Map.of(), CampaignWeapons.serialize(entry, stock, stock));
         equal(Map.of("range", 810f), CampaignWeapons.serialize(entry, entry.effective(Map.of("range", 810)), stock));
 
+        var sentinel = new FiringCycle.Gun(0, .5f, 0, 0, 0, false, false);
+        var mod = new CampaignWeapons.Entry("native_zero", "Mod cannon", null, stock.base(), stock.ammo(),
+                rates, sentinel, stock.handling(), null, null);
+        var nativeDraft = new WeaponDraft(mod.original(), mod.original());
+        equal(mod.original(), nativeDraft.settings());
+        nativeDraft.edit(RANGE, "999");
+        equal(Map.of("range", 999f), CampaignWeapons.serialize(mod, nativeDraft.settings(), mod.original()));
+        equal(true, CampaignWeapons.inactiveReason(mod, Map.of("range", 999f)) == null);
+        equal(true, CampaignWeapons.inactiveReason(mod, Map.of("shots", 0)) != null);
+        nativeDraft.edit(REFIRE, ".45");
+        equal(0, ((FiringCycle.Gun) nativeDraft.settings().cycle()).shots());
+        equal(true, mod.preview(nativeDraft.settings()) == null);
+        nativeDraft.edit(SHOTS, "1");
+        equal(1, ((FiringCycle.Gun) nativeDraft.settings().cycle()).shots());
+        nativeDraft.reset(SHOTS);
+        equal(0, ((FiringCycle.Gun) nativeDraft.settings().cycle()).shots());
+        reject(nativeDraft, SHOTS, "0.00000000001");
         var filters = new CampaignFilters();
         var missing = java.util.stream.IntStream.range(0, 2000).mapToObj(i ->
                 new CampaignWeapons.Entry("absent_" + i, "Missing", null, null, null, null, null, null, null, "Missing")).toList();
@@ -358,6 +375,15 @@ public final class WeaponDraftTest {
     }
 
     private static void checkFilters() {
+        var dme = WeaponSearch.of("Horn Attack Gun", "istl_NTKcannon",
+                "Dassault-Mikoyan Engineering", "istl_dassaultmikoyan");
+        equal(true, dme.matches(new String[]{"dme", "horn"}));
+        equal(true, dme.matches(new String[]{"mikoyan", "ntkcannon"}));
+        equal(true, dme.matches(new String[]{"istl_dassaultmikoyan"}));
+        equal(false, dme.matches(new String[]{"uaf", "horn"}));
+        equal(true, WeaponSearch.of("Other", "test", "United Aurora Federation", "source")
+                .matches(new String[]{"uaf"}));
+        equal(true, WeaponSearch.of("Other", "test", "Vanilla", "starsector").matches(new String[]{"vanilla"}));
         var filters = new CampaignFilters();
         var row = Map.of(DESIGN, Set.of("Common"), SIZE, Set.of("Small"),
                 TYPE, Set.of("Energy", "Beam"), CampaignFilters.Group.DAMAGE, Set.of("Kinetic"));

@@ -136,6 +136,7 @@ final class WeaponDraft {
             }
             if (f == CAPACITY || f == BATCH || f == SHOTS) {
                 double n = Double.parseDouble(s);
+                if (f == SHOTS && n == 0 && baseline(f) == 0) return 0f;
                 boolean valid = f == SHOTS ? FiringCycle.wholeShots(n) : Ammo.wholeRounds(n);
                 return valid ? (float) n : Float.NaN;
             }
@@ -169,7 +170,8 @@ final class WeaponDraft {
 
     boolean valid(Field field, float value) {
         // A few system-only targeting beams ship with a zero-range sentinel.
-        return field.valid(value) || (field == RANGE || field.stat != null)
+        return field.valid(value) || (field == SHOTS && value == 0 && baseline(field) == 0)
+                || (field == RANGE || field.stat != null)
                 && Float.isFinite(value) && value == baseline(field);
     }
 
@@ -228,7 +230,7 @@ final class WeaponDraft {
             result = new FiringCycle.Gun(number(UP), number(REFIRE), (int) number(SHOTS), number(SPACING),
                     number(CHARGE_FLUX), autoCharge, interruptible);
         }
-        if (!result.equals(original.cycle())) result.validate();
+        result.validateChange(original.cycle());
         return result;
     }
 

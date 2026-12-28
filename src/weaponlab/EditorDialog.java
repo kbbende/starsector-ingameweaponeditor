@@ -98,7 +98,7 @@ final class EditorDialog extends BaseCustomDialogDelegate implements Interaction
         float left = layout.sidebar(), height = layout.height();
         pageSize = layout.pageSize();
         label(root, 8, 2, left, "Weapon Editor", true);
-        label(root, 8, 31, left, "Search by name or weapon ID", false);
+        label(root, 8, 31, left, "Search by name, ID or mod", false);
         search = field(root, 8, 51, left, "", 100);
         filter = button(root, 8, 81, left * .56f, "", () -> {
             modifiedOnly = !modifiedOnly;
@@ -140,9 +140,9 @@ final class EditorDialog extends BaseCustomDialogDelegate implements Interaction
             refresh();
         });
         matches.clear();
+        String[] terms = query.split("\\s+");
         for (Entry e : catalog) {
-            if (!filters.matches(e) || modifiedOnly && !weapons.modified(e.id())) continue;
-            if (e.name().toLowerCase(Locale.ROOT).contains(query) || e.id().toLowerCase(Locale.ROOT).contains(query)) matches.add(e);
+            if ((!modifiedOnly || weapons.modified(e.id())) && filters.matches(e, terms)) matches.add(e);
         }
         page = Math.min(page, Math.max(0, matches.size() - 1) / pageSize);
         int start = page * pageSize, end = Math.min(start + pageSize, matches.size());

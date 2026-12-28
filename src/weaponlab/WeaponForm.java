@@ -125,7 +125,8 @@ final class WeaponForm extends BaseCustomUIPanelPlugin {
             float titleWidth = split ? column : width;
             singleLine(label(panel, 0, 0, titleWidth, " ", true), selected.name(), titleWidth - 10);
             LabelAPI identifier = label(panel, 0, 22, titleWidth, "", false);
-            singleLine(identifier, selected.id(), titleWidth - 10);
+            String source = WeaponSearch.index(selected).source();
+            singleLine(identifier, source.isBlank() ? selected.id() : selected.id() + "   /   " + source, titleWidth - 10);
             identifier.setColor(Misc.getGrayColor());
             summary = split ? label(panel, column + 16, 8, column, "", false) : null;
             if (summary != null) {
@@ -283,7 +284,9 @@ final class WeaponForm extends BaseCustomUIPanelPlugin {
             toggle("Auto-charge", gun.autoCharge(), draft.autoCharge, "On", "Off", v -> draft.autoCharge = v);
             toggle("Interruptible burst", gun.interruptible(), draft.interruptible,
                     "On", "Off", v -> draft.interruptible = v);
-            note("Auto-charge completes a tapped shot.");
+            if (gun.shots() == 0)
+                note("The mod defines zero shots. Leave 0 to preserve its firing pattern.");
+            else note("Auto-charge completes a tapped shot.");
         } else if (selected.originalCycle() instanceof FiringCycle.Beam beam) {
             toggle("Beam mode", beam.burst(), draft.burstBeam, "Burst", column < 600 ? "Steady" : "Continuous", v -> draft.burstBeam = v);
             row(UP);
@@ -518,7 +521,7 @@ final class WeaponForm extends BaseCustomUIPanelPlugin {
     private void refresh() {
         for (StatRow row : rows.values()) row.update(draft);
         refreshFitting();
-        if (efficiency == null) return;
+        if (efficiency == null && summary == null) return;
         Ammo ammo = null;
         WeaponRates rates = null;
         FiringCycle timing = null;
@@ -532,10 +535,12 @@ final class WeaponForm extends BaseCustomUIPanelPlugin {
             // Keep the draft editable and suppress invalid projections.
         }
         if (summary != null) {
-            summary.setText(rates == null ? "Check draft values" : "DPS  " + rounded(rates.dps())
+            boolean zero = timing instanceof FiringCycle.Gun gun && gun.shots() == 0;
+            summary.setText(zero ? "Mod-defined burst" : rates == null ? "Check draft values" : "DPS  " + rounded(rates.dps())
                     + "      Flux / s  " + rounded(rates.fluxPerSecond())
                     + "      Flux / damage  " + rounded(rates.efficiency()));
         }
+        if (efficiency == null) return;
         if (damageRate != null) {
             cycleTime.update(timing == null ? Float.NaN : timing.seconds());
             frequency.update(rates == null || rates.rof() <= 0 ? Float.NaN : rates.rof());

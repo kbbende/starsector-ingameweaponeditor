@@ -1,0 +1,49 @@
+name: Publish Shared Weapon Lab 1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['dist/SharedWeaponLab-1.0.0.zip']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'kbbende/starsector-ingameweaponeditor'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the tested ZIP and publish v1.0.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          file=SharedWeaponLab-1.0.0.zip
+          gh api -H 'Accept: application/vnd.github.raw+json' \
+            "repos/$GITHUB_REPOSITORY/contents/dist/$file?ref=$GITHUB_SHA" > "$file"
+          echo "2ccb3eff8c93bba52b558a0cc68be35ea8303c918f83b1cc044aadd9b9802a30  $file" | sha256sum --check
+          cat > notes.md <<'NOTES'
+          Shared Weapon Lab 1.0.0 targets **Starsector 0.98.5a-RC9**. No additional libraries are required.
+
+          ### Install
+
+          Download **SharedWeaponLab-1.0.0.zip** from Assets below. If upgrading, move the old SharedWeaponLab folder out of `mods` first. Extract the ZIP into `mods`, check for `mods/SharedWeaponLab/mod_info.json`, and enable the mod in the launcher.
+
+          ### Open the editor
+
+          - On the campaign map, use **Ctrl+Shift+E** or assign the Weapon Editor ability.
+          - In refit, hover over a weapon, press **F2**, and choose **Edit weapon stats**.
+          - In combat, pause in flight view and press **Ctrl+Shift+E**.
+
+          Edit weapon base stats by ID across fleets while retaining normal ship bonuses. Compare original and edited values, search by weapon or source mod, and export a plain-text change report. Save your campaign to keep edits. Simulator and standalone mission changes end with the fight.
+
+          ### Compatibility
+
+          Tested with vanilla data, UAF 0.8.4c1 and DME 1.9gHijacked. Some scripted payloads and shared missile components remain protected. Reselect the ship in refit after flux changes to refresh its total.
+
+          [Guide](https://github.com/kbbende/starsector-ingameweaponeditor/blob/v1.0.0/GUIDE.md) · [Weapon coverage](https://github.com/kbbende/starsector-ingameweaponeditor/blob/v1.0.0/verification/COVERAGE-1.0.md) · [Test results](https://github.com/kbbende/starsector-ingameweaponeditor/blob/v1.0.0/verification/RELEASE-1.0.md)
+
+          SHA-256 `2ccb3eff8c93bba52b558a0cc68be35ea8303c918f83b1cc044aadd9b9802a30`
+          NOTES
+          gh release create v1.0.0 "$file" --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" --title 'Shared Weapon Lab 1.0.0' --notes-file notes.md

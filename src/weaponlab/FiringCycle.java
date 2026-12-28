@@ -11,6 +11,19 @@ sealed interface FiringCycle {
     float up();
     float seconds();
     void validate();
+
+    default void validateChange(FiringCycle original) {
+        if (equals(original)) return;
+        // Some mods author zero-shot weapons. A timing edit may preserve that
+        // sentinel. Never save a zero as a new burst size on a different gun.
+        if (this instanceof Gun gun && gun.shots == 0 && original instanceof Gun old && old.shots == 0) {
+            nonNegative(gun.up, gun.refire, gun.spacing, gun.chargeFlux, gun.seconds());
+            if (gun.seconds() == 0 && old.seconds() > 0)
+                throw new IllegalArgumentException("The whole firing cycle must take longer than zero.");
+            return;
+        }
+        validate();
+    }
     FiringCycle withOverrides(Map<String, Number> fields);
     void saveDifferences(FiringCycle original, Map<String, Number> fields);
     void write(WeaponSpecAPI spec, FiringCycle previous);
@@ -52,7 +65,7 @@ sealed interface FiringCycle {
 
     record Gun(float up, float refire, int shots, float spacing, float chargeFlux,
                boolean autoCharge, boolean interruptible) implements FiringCycle {
-        public float seconds() { return up + refire + (shots - 1) * spacing; }
+        public float seconds() { return up + refire + Math.max(0, shots - 1) * spacing; }
 
         public void validate() {
             nonNegative(up, refire, spacing, chargeFlux, seconds());

@@ -1,0 +1,30 @@
+Shared Weapon Lab | Campaign edits
+Weapon IDs: 4
+
+Match the exact id in data/weapons/weapon_data.csv.
+Values are absolute: enabled baseline -> applied value, before ship bonuses.
+Inactive entries are stored only. Skip them when editing files.
+CSV names in quotes are column headers. Preserve all unrelated cells and rows.
+Check overlapping mod rows and scripts before editing. A spec and its CSV can have different sources.
+For non-CSV changes, follow the weapon .wpn and its projectileSpecId to the .proj.
+Unlimited ammo uses an empty ammo cell. Reload seconds = reload size / ammo per second.
+
+------------------------------------------------------------
+Heavy Autocannon  [id=heavyac]
+Origin: Vanilla (Starsector)
+  .wpn barrelMode  ALTERNATING -> LINKED   (Barrel mode)
+
+------------------------------------------------------------
+Horn Attack Gun  [id=istl_NTKcannon]
+Origin: Dassault-Mikoyan Engineering [istl_dassaultmikoyan]  mods/Dassault-Mikoyan Engineering-1.9gHijacked/
+  CSV "range"  700 -> 973   (Range (su))
+
+------------------------------------------------------------
+Pulse Laser  [id=pulselaser]
+Origin: Vanilla (Starsector)
+  CSV "hints"  none -> PD_ONLY   (Point defense. Replace only PD, PD_ALSO and PD_ONLY. Preserve all other hints.)
+
+------------------------------------------------------------
+155mm CN Class III  [id=uaf_fw_155mm_class_iii]
+Origin: United Aurora Federation [uaf]  mods/United Aurora Federation-0.8.4c1/
+  CSV "range"  750 -> 927   (Range (su))

@@ -59,6 +59,7 @@ final class CampaignWeapons {
         WeaponRates preview(Settings settings) {
             Ammo ammo = settings.ammo();
             FiringCycle timing = settings.cycle();
+            if (timing instanceof FiringCycle.Gun gun && gun.shots() == 0) return null;
             boolean sameCycle = originalCycle.equals(timing);
             if (!direct()) {
                 if (originalRates == null) return null;
@@ -144,53 +145,74 @@ final class CampaignWeapons {
         return new CampaignWeapons(null, engine);
     }
 
+    private static void indexOwners(WeaponSpecAPI spec, Map<Object, String> owners) {
+        if (spec.getAIHints() != null)
+            owners.merge(spec.getAIHints(), spec.getWeaponId(), (a, b) -> a.equals(b) ? a : "");
+        if (spec instanceof BeamWeaponSpecAPI beam && beam.getPierceSet() != null) {
+            owners.merge(beam.getPierceSet(), spec.getWeaponId(), (a, b) -> a.equals(b) ? a : "");
+        }
+        if (spec.getProjectileSpec() instanceof MissileSpecAPI m) MissileSupport.index(owners, spec.getWeaponId(), m);
+        if (spec.getProjectileSpec() instanceof ProjectileSpecAPI shot) {
+            for (Object object : new Object[] {shot, shot.getDamage()}) {
+                if (object != null) owners.merge(object, spec.getWeaponId(), (a, b) -> a.equals(b) ? a : "");
+            }
+        }
+    }
+
+    private static Entry inspect(WeaponSpecAPI spec, Map<Object, String> owners) {
+        String id = spec.getWeaponId(), name = spec.getWeaponName();
+        String reason = null;
+        MissileSupport missile = null;
+        if (spec.getType() == WeaponType.DECORATIVE) reason = "This is a decorative mount.";
+        else if (spec instanceof ProjectileWeaponSpecAPI gun && spec.getProjectileSpec() instanceof MissileSpecAPI m) {
+            missile = MissileSupport.inspect(gun, m, owners);
+            reason = missile.reason();
+        } else if (!(spec instanceof BeamWeaponSpecAPI)) {
+            if (!(spec instanceof ProjectileWeaponSpecAPI) || !(spec.getProjectileSpec() instanceof ProjectileSpecAPI shot)) {
+                reason = "Damage and range use a separate payload model.";
+            } else if (shot.getDamage() == null) {
+                reason = "This projectile has no editable base damage.";
+            } else if (!id.equals(owners.get(shot)) || !id.equals(owners.get(shot.getDamage()))) {
+                reason = "Another weapon ID shares this payload.";
+            }
+        }
+        boolean hasSupply = spec.getType() != WeaponType.DECORATIVE
+                && (spec instanceof ProjectileWeaponSpecAPI || spec instanceof BeamWeaponSpecAPI);
+        return new Entry(id, name == null || name.isBlank() ? id : name, spec,
+                reason == null || missile != null ? Entry.read(spec) : null, hasSupply ? Ammo.read(spec) : null,
+                hasSupply ? WeaponRates.snapshot(spec) : null, hasSupply ? FiringCycle.read(spec) : null,
+                hasSupply ? Handling.read(spec, reason == null, spec instanceof BeamWeaponSpecAPI beam
+                        && id.equals(owners.get(beam.getPierceSet())), missile,
+                        id.equals(owners.get(spec.getAIHints()))) : null, missile, reason);
+    }
+
     private CampaignWeapons(SectorAPI sector, CombatEngineAPI mission) {
         this.mission = mission;
         this.sector = sector;
         List<WeaponSpecAPI> specs = Global.getSettings().getActuallyAllWeaponSpecs();
         Map<Object, String> owners = new IdentityHashMap<>();
+        Map<String, WeaponSpecAPI> weapons = new LinkedHashMap<>();
         for (WeaponSpecAPI spec : specs) {
-            if (spec.getAIHints() != null)
-                owners.merge(spec.getAIHints(), spec.getWeaponId(), (a, b) -> a.equals(b) ? a : "");
-            if (spec instanceof BeamWeaponSpecAPI beam && beam.getPierceSet() != null) {
-                owners.merge(beam.getPierceSet(), spec.getWeaponId(), (a, b) -> a.equals(b) ? a : "");
-            }
-            if (spec.getProjectileSpec() instanceof MissileSpecAPI m) MissileSupport.index(owners, spec.getWeaponId(), m);
-            if (spec.getProjectileSpec() instanceof ProjectileSpecAPI shot) {
-                for (Object object : new Object[] {shot, shot.getDamage()}) {
-                    if (object != null) owners.merge(object, spec.getWeaponId(), (a, b) -> a.equals(b) ? a : "");
-                }
+            if (spec == null) continue;
+            String id = spec.getWeaponId();
+            if (id == null || id.isBlank()) continue;
+            try {
+                indexOwners(spec, owners);
+                weapons.putIfAbsent(id, spec);
+            } catch (RuntimeException error) {
+                LOG.warn("[SWL-CAM] Could not index weapon " + id, error);
             }
         }
-        for (WeaponSpecAPI spec : specs) {
-            String id = spec.getWeaponId(), name = spec.getWeaponName();
-            if (byId.containsKey(id)) continue;
-            String reason = null;
-            MissileSupport missile = null;
-            if (spec.getType() == WeaponType.DECORATIVE) reason = "This is a decorative mount.";
-            else if (spec instanceof ProjectileWeaponSpecAPI gun && spec.getProjectileSpec() instanceof MissileSpecAPI m) {
-                missile = MissileSupport.inspect(gun, m, owners);
-                reason = missile.reason();
-            } else if (!(spec instanceof BeamWeaponSpecAPI)) {
-                if (!(spec instanceof ProjectileWeaponSpecAPI) || !(spec.getProjectileSpec() instanceof ProjectileSpecAPI shot)) {
-                    reason = "Damage and range use a separate payload model.";
-                } else if (shot.getDamage() == null) {
-                    reason = "This projectile has no editable base damage.";
-                } else if (!id.equals(owners.get(shot)) || !id.equals(owners.get(shot.getDamage()))) {
-                    reason = "Another weapon ID shares this payload.";
-                }
+        weapons.forEach((id, spec) -> {
+            try {
+                Entry entry = inspect(spec, owners);
+                catalog.add(entry);
+                byId.put(id, entry);
+            } catch (RuntimeException error) {
+                // A custom spec must not prevent opening a campaign. Keep saved fields inactive.
+                LOG.warn("[SWL-CAM] Unsupported weapon " + id, error);
             }
-            boolean hasSupply = spec.getType() != WeaponType.DECORATIVE
-                    && (spec instanceof ProjectileWeaponSpecAPI || spec instanceof BeamWeaponSpecAPI);
-            Entry entry = new Entry(id, name == null || name.isBlank() ? id : name, spec,
-                    reason == null || missile != null ? Entry.read(spec) : null, hasSupply ? Ammo.read(spec) : null,
-                    hasSupply ? WeaponRates.snapshot(spec) : null, hasSupply ? FiringCycle.read(spec) : null,
-                    hasSupply ? Handling.read(spec, reason == null, spec instanceof BeamWeaponSpecAPI beam
-                            && id.equals(owners.get(beam.getPierceSet())), missile,
-                            id.equals(owners.get(spec.getAIHints()))) : null, missile, reason);
-            catalog.add(entry);
-            byId.put(id, entry);
-        }
+        });
         catalog.sort(Comparator.comparing(Entry::name, String.CASE_INSENSITIVE_ORDER).thenComparing(Entry::id));
         if (sector != null && sector.getPersistentData().get(KEY) instanceof Map<?, ?> saved) {
             for (var row : saved.entrySet()) {
@@ -217,10 +239,7 @@ final class CampaignWeapons {
             CampaignWeapons incoming = new CampaignWeapons(sector, null);
             active = incoming;
             try {
-                incoming.overrides.forEach((id, fields) -> {
-                    Entry e = incoming.byId.get(id);
-                    if (!incoming.inactive.containsKey(id)) incoming.change(e, Map.of(), fields, "LOAD");
-                });
+                incoming.overrides.forEach(incoming::loadOverride);
             } catch (RuntimeException error) {
                 leave();
                 throw error;
@@ -228,6 +247,17 @@ final class CampaignWeapons {
             LOG.info("[SWL-CAM] READY overrides=" + incoming.count() + " weapons=" + incoming.catalog.size());
         }
         return active;
+    }
+
+    private void loadOverride(String id, Map<String, Number> fields) {
+        if (inactive.containsKey(id)) return;
+        try {
+            change(byId.get(id), Map.of(), fields, "LOAD");
+        } catch (IllegalArgumentException error) {
+            // change() rolled this ID back. Keep the saved fields for a compatible mod version.
+            inactive.put(id, "The loaded weapon rejected this edit. See starsector.log.");
+            LOG.warn("[SWL-CAM] INACTIVE id=" + id + " reason=load failed", error);
+        }
     }
 
     static void leave() {
@@ -263,7 +293,10 @@ final class CampaignWeapons {
             }
             return null;
         } catch (IllegalArgumentException ex) {
-            return ex.getMessage();
+            return ex.getMessage() == null ? "Invalid saved values." : ex.getMessage();
+        } catch (RuntimeException ex) {
+            LOG.warn("[SWL-CAM] Cannot validate " + entry.id(), ex);
+            return "This mod's weapon data cannot use the saved edit.";
         }
     }
 
@@ -309,20 +342,31 @@ final class CampaignWeapons {
                     LiveMounts.change(engine, e, before, target);
             }
         } catch (RuntimeException error) {
-            e.write(target, before);
-            throw error;
+            try {
+                e.write(target, before);
+            } catch (RuntimeException rollback) {
+                error.addSuppressed(rollback);
+                throw new IllegalStateException("Could not restore " + e.id(), error);
+            }
+            if (error instanceof IllegalArgumentException invalid) throw invalid;
+            LOG.warn("[SWL-CAM] Rejected edit for " + e.id(), error);
+            throw new IllegalArgumentException("The weapon rejected this edit. See starsector.log.", error);
         }
-        LOG.info("[SWL-CAM] " + action + " id=" + e.id() + " base=" + e.baseline()
-                + " live=" + (e.baseline() == null ? null : Entry.read(e.spec()))
-                + " ammo=" + Ammo.read(e.spec()) + " cycle=" + FiringCycle.read(e.spec())
-                + " handling=" + e.liveHandling()
-                + " rates=" + WeaponRates.snapshot(e.spec()));
+        try {
+            LOG.info("[SWL-CAM] " + action + " id=" + e.id() + " base=" + e.baseline()
+                    + " live=" + (e.baseline() == null ? null : Entry.read(e.spec()))
+                    + " ammo=" + Ammo.read(e.spec()) + " cycle=" + FiringCycle.read(e.spec())
+                    + " handling=" + e.liveHandling()
+                    + " rates=" + WeaponRates.snapshot(e.spec()));
+        } catch (RuntimeException error) {
+            LOG.warn("[SWL-CAM] Unable to log mounted stats for " + e.id(), error);
+        }
     }
 
     private static void validate(Entry e, Settings settings) {
         Ammo ammo = settings.ammo();
         if (!ammo.equals(e.originalAmmo())) ammo.validate();
-        if (!settings.cycle().equals(e.originalCycle())) settings.cycle().validate();
+        settings.cycle().validateChange(e.originalCycle());
         settings.handling().validate(e.originalHandling());
         Values base = settings.base();
         if (base == null) {

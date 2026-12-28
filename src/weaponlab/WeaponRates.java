@@ -43,7 +43,7 @@ record WeaponRates(float dps, float sustainedDps, float fluxPerSecond, float sus
                                        float fluxPerUnit, int barrels, Ammo ammo) {
         int shots = gun.shots();
         float cycle = gun.seconds();
-        if (cycle <= 0f) return null;
+        if (shots <= 0 || cycle <= 0f) return null;
         float damage = shotDamage * shots;
         float flux = gun.up() * gun.chargeFlux() + fluxPerUnit * shots * barrels;
         float dps = damage / cycle;

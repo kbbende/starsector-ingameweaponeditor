@@ -46,7 +46,7 @@ def build(game):
                                        "-constants", "com.fs.starfarer.Version"], text=True)
     match = re.search(r'versionOnly = "([^"]+)"', version)
     if not match or match[1] != INFO["gameVersion"]:
-        raise SystemExit(f"This milestone targets {INFO['gameVersion']}. Found {match[1] if match else 'unknown'}.")
+        raise SystemExit(f"This release targets {INFO['gameVersion']}. Found {match[1] if match else 'unknown'}.")
     with ZipFile(game / "starfarer.api.jar") as api:
         header = api.read("com/fs/starfarer/api/loading/WeaponSpecAPI.class")[:8]
     target = int.from_bytes(header[6:8], "big") - 44
@@ -67,8 +67,12 @@ def build(game):
     output = DIST / f"SharedWeaponLab-{INFO['version']}.zip"
     with tempfile.NamedTemporaryFile(dir=DIST, delete=False) as pending:
         pending.write(payload)
-    os.chmod(pending.name, 0o644)
-    os.replace(pending.name, output)
+    try:
+        check_package(pending.name)
+        os.chmod(pending.name, 0o644)
+        os.replace(pending.name, output)
+    finally:
+        Path(pending.name).unlink(missing_ok=True)
     print(f"{output}\nSHA-256 {hashlib.sha256(payload).hexdigest()}", flush=True)
     return output
 
@@ -80,12 +84,26 @@ def check_package(package, staged=False):
     with ZipFile(package) as release:
         if release.testzip() or [f for f in release.namelist() if f.endswith(".jar")] != [main]:
             raise ValueError("Invalid archive or unexpected libraries")
+        if len(set(release.namelist())) != len(release.namelist()):
+            raise ValueError("Duplicate archive entry")
+        metadata = json.loads(release.read(root + "mod_info.json"))
+        if metadata["id"] != INFO["id"] or metadata["gameVersion"] != INFO["gameVersion"] or metadata["jars"] != INFO["jars"]:
+            raise ValueError("Unexpected mod identity, game version or classpath")
+        if staged:
+            mods = PLAYTEST / "mods"
+            extra = {p.relative_to(mods).as_posix() for p in (mods / root).rglob("*") if p.is_file()} - set(release.namelist())
+            if extra:
+                raise ValueError(f"Unexpected files in the staged editor folder: {sorted(extra)}")
         for name in release.namelist():
             if not name.startswith(root) or name.endswith(".class") or ".." in Path(name).parts:
                 raise ValueError(f"Unexpected release entry {name}")
             if staged and release.read(name) != (PLAYTEST / "mods" / name).read_bytes():
                 raise ValueError(f"Staged file differs from the release: {name}")
         with ZipFile(io.BytesIO(release.read(main))) as jar:
+            required = [metadata["modPlugin"], *json.loads(release.read(root + "data/config/settings.json"))["plugins"].values()]
+            if len(set(jar.namelist())) != len(jar.namelist()) or any(
+                    cls.replace(".", "/") + ".class" not in jar.namelist() for cls in required):
+                raise ValueError("Missing plugin entry point or duplicate class")
             for name in jar.namelist():
                 source = name.split("$")[0].removesuffix(".class") + ".java"
                 if not name.endswith(".class") or not any((base / source).is_file() for base in (ROOT / "src", MOD)):
@@ -97,7 +115,6 @@ def check_package(package, staged=False):
 
 def test(game, package):
     """Test the actual packaged editor without loading a campaign."""
-    check_package(package)
     if package.read_bytes() != build(game).read_bytes():
         raise ValueError("Rebuilding produced different ZIP bytes")
     print("Repeat build is byte-identical", flush=True)

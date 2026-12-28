@@ -1,0 +1,20 @@
+68191 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] REJECT id=uaf_fw_155mm_class_iii cause=java.lang.IllegalArgumentException: Shots / burst must be a positive whole number.
+68207 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] REJECT id=uaf_fw_awp_class_i cause=java.lang.IllegalArgumentException: Shots / burst must be a positive whole number.
+68232 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] REJECT id=uaf_fw_edge_type_iii cause=java.lang.IllegalArgumentException: Shots / burst must be a positive whole number.
+68232 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] REJECT id=uaf_fw_edge_type_iii_overload cause=java.lang.IllegalArgumentException: Shots / burst must be a positive whole number.
+68318 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] REJECT id=uaf_fw_usb_class_i cause=java.lang.IllegalArgumentException: Shots / burst must be a positive whole number.
+68318 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] REJECT id=uaf_fw_usb_class_ii cause=java.lang.IllegalArgumentException: Shots / burst must be a positive whole number.
+68318 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] REJECT id=uaf_fw_usb_class_iii cause=java.lang.IllegalArgumentException: Shots / burst must be a positive whole number.
+68318 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] REJECT id=uaf_fw_usb_class_iv_n cause=java.lang.IllegalArgumentException: Shots / burst must be a positive whole number.
+68345 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] CAT source=istl_dassaultmikoyan total=177 search=177 editable=167 direct=107 roundtrips=167 beams=21
+68345 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] CAT source=uaf total=336 search=336 editable=176 direct=115 roundtrips=168 beams=1
+68345 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] CAT source=vanilla total=163 search=163 editable=153 direct=108 roundtrips=0 beams=0
+68346 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] AUDIT failures=8 pending=0
+70087 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] SHOT id=uaf_pd_reina_ii phase=0 range=450.0 rounds=2 damage=40.0 flux=13.0 modified=false
+70099 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] SHOT id=istl_NTKcannon phase=0 range=700.0 rounds=1 damage=75.0 flux=90.0 modified=false
+70163 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] Exported 2 IDs to saves/common/SharedWeaponLab-edits-10.txt.data
+71881 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] SHOT id=uaf_pd_reina_ii phase=1 range=999.0 rounds=2 damage=218.0 flux=86.0 modified=true
+71883 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] SHOT id=istl_NTKcannon phase=1 range=999.0 rounds=1 damage=109.0 flux=43.0 modified=true
+73625 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] SHOT id=uaf_pd_reina_ii phase=2 range=450.0 rounds=2 damage=40.0 flux=13.0 modified=false
+73625 [Thread-3] INFO  weaponlab.CompatibilityProbe  - [SWL-14] SHOT id=istl_NTKcannon phase=2 range=700.0 rounds=1 damage=75.0 flux=90.0 modified=false
+77611 [Thread-3] INFO  weaponlab.RangeTrial  - [SWL] END result=PASS shots=22 impacts=10 ranges=12 crossings=8 staleFlux=0 failures=0

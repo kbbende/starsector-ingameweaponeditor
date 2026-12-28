@@ -8,6 +8,7 @@
 *.zip
 /dist/*
 !/dist/SharedWeaponLab-0.13.0.zip
+!/dist/SharedWeaponLab-1.0.0.zip
 
 # Python and local editor state
 __pycache__/
